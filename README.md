@@ -1,18 +1,19 @@
 <h1>Card Matcher</h1>
 
-<img src="https://i.imgur.com/JgcHjB5.png" height="80%" width="80%" alt="Dualing Drivers Demo"/>
+<img src="https://i.imgur.com/MZdojpQ.png" height="80%" width="80%" alt="Card Matcher Image"/>
 
 ### [YouTube Demonstration](https://youtu.be/-6-AxN3fKnk)
 
 <h2>Description</h2>
-<p></p>Dualing Drivers is a local player-versus-player tank combat game developed in MonoGame, where two players battle on the same device with the goal of eliminating their opponent first. The game features multiple preset levels as well as a built-in level editor that allows players to design and play custom maps. Gameplay is enhanced through strategically placed power-ups that grant temporary advantages, and a tile-based environment system that includes pass-through tiles, breakable terrain, and solid obstacles that affect both movement and projectile behavior.</p>
-<p>My contributions focused on the tile system and power-up mechanics, including implementing tile interactions (breakable, pass-through, and solid tiles), collision behavior, and power-up pickup and effect logic.</p>
+<p></p>Independently designed and implemented a complete browser-based game using JavaScript and PixiJS, handling core gameplay systems, UI flow, and state management. I built the card logic using ES6 classes, including flip handling, match evaluation, and interaction locking, and implemented a Fisher–Yates shuffle system that dynamically repositions cards mid-game. I structured the project across multiple scripts, created scene-based navigation (start, instructions, gameplay, and game-over), integrated a real-time timer system, and loaded assets efficiently using sprite sheets and custom fonts to support a polished user experience.</p>
 
 <h2>Languages and Utilities Used</h2>
 
-- <b>C#</b> 
-- <b>Visual Studio</b>
-- <b>Monogame</b>
+- <b>JavaScript</b> 
+- <b>HTML</b>
+- <b>Visual Studio Code</b>
+- <b>PixiJS</b>
+- <b>WebFont Loader</b>
 
 <!--
  ```diff
